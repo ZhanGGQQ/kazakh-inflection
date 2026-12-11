@@ -1,0 +1,9 @@
+.runtime*/
+.venv/
+__pycache__/
+data/
+tmp/
+nlp-template.html
+sms-data.zip
+*.zip
+*.bundle

@@ -1,0 +1,23 @@
+{
+  "comparison": "The hybrid has the highest grouped mean AP, but the character-only SVM has the highest grouped F1 at the default threshold. The paired interval includes zero, so the observed F1 gain over the word baseline is uncertain.",
+  "examples": [
+    {
+      "row": 1261,
+      "labels": "ham / spam",
+      "excerpt": "“We have sent JD for Customer Service […] For details contact us.”",
+      "comment": "A recruitment message has a call to action despite its ham label."
+    },
+    {
+      "row": 69,
+      "labels": "spam / ham",
+      "excerpt": "“Did you hear about the new ‘Divorce Barbie’?”",
+      "comment": "The corpus labels the message as spam, while the text reads as a joke without an overt offer."
+    },
+    {
+      "row": 334,
+      "labels": "spam / ham",
+      "excerpt": "“Call Germany for only [price] pence per minute! […]”",
+      "comment": "The model misses a low-rate calling offer."
+    }
+  ]
+}
