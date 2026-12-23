@@ -1,0 +1,11 @@
+{
+  "kaz.dev": "ce8ac6978fe6844cfd037f8ab96622894ed572d5f85f2ca2fde1967d6ae40ba0",
+  "kaz.gold": "c42ec770d1e6d71992e26a6a72257dce5b69aad35f5544b3ae1b75a476c8986e",
+  "kaz.test": "4bed5043883c2333ac7b85524698a2264cb5c689fa95ec8483f43655e45fe8ce",
+  "kaz_large.train": "5fd690e4220a62510cabe31a1a7ed090ce836638e2ec299dfaf475a119315b86",
+  "predictions_cluzh_part1_kaz_large.test": "a3f76ef14df82bc733195307889204bb5cedcea690cb366ba13948ffde669b5f",
+  "predictions_osu_part1_kaz_large.test": "f9dfa0001989b9e8e1c5b7bf1340f1f3422ff1bdf559e185d63807e350b6c138",
+  "predictions_tuemorph_main_kaz_large.test": "dec4983fbdbf53d2c1d217436cf055ccdd2b5a0b653c88609a83f6aa66872015",
+  "predictions_ubc_part1_kaz_small.test": "2c7100edceb1340307d0359001cd79ccf851cd2bb06ac171b361a6ff80c69ac2",
+  "predictions_umelb_part1_kaz_large.test": "18867a6316e042f342149ba853160aeccd85b5280e81b195b282b3170b70aa54"
+}

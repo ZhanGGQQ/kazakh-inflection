@@ -3,7 +3,6 @@
 __pycache__/
 data/
 tmp/
-nlp-template.html
-sms-data.zip
+defense-ru.md
 *.zip
 *.bundle
