@@ -70,4 +70,4 @@ The three CPU runs use PyTorch 2.14.1+cpu on Python 3.14.8, four threads, seeds 
 
 The [shared task release](https://github.com/sigmorphon/2022InflectionST/tree/e96ceb622317930741913ecf3c31604a00aa44a6) is pinned in [fetch.py](fetch.py). Original train, development, gold and team files stay outside Git. [UniMorph Kazakh](https://github.com/unimorph/kaz) credits Eleanor Chodroff for verbs and Khuyagbaatar Batsuren for nouns. The sources are Nabiyev (2015), Turkicum (2019) and Polish Wiktionary. The resource lists [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Derived benchmark outputs and error annotations are shared under the same license. Predictions are machine-generated, and the examples retain original orthography. See the report for full citations and assistance disclosure.
 
-The repository retains its original URL. The previous, unrelated [SMS project is preserved in Git history](https://github.com/ZhanGGQQ/nlp-sms-spam-templates/tree/7821aa49282f1fbd6ef2163fb88fc27632c5174c).
+The previous [SMS project is preserved in Git history](https://github.com/ZhanGGQQ/kazakh-inflection/tree/7821aa49282f1fbd6ef2163fb88fc27632c5174c).

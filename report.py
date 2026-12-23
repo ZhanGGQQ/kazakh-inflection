@@ -12,7 +12,7 @@ from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen.canvas import Canvas
 from reportlab.platypus import Paragraph
 
-repo = "https://github.com/ZhanGGQQ/nlp-sms-spam-templates"
+repo = "https://github.com/ZhanGGQQ/kazakh-inflection"
 data = "https://github.com/sigmorphon/2022InflectionST"
 src = "https://github.com/unimorph/kaz"
 acl = "https://aclanthology.org/"
@@ -149,7 +149,7 @@ write(R, 148, "SIGMORPHON–UniMorph 2022  /  Kazakh, large", 10, "UI", gray, Tr
 y = 171
 sub("Abstract")
 p("Can an inflection system produce a form when it has never seen the requested combination of grammatical features in training? We test this question on Kazakh. A language-specific generator learns vowel preferences and reusable verb bases from 7,000 annotated forms. Handwritten rules then compose the remaining suffixes. The system matches 1,967 of 1,994 official test targets (98.65%), including 986 of 1,000 rows with a feature bundle absent from training. A published Transformer scores 68.81% on the same test [8]. The result depends on linguistic knowledge and development examples. Only 14 test rows have bundles absent from both training and development.")
-p("<b>Code and results</b>   " + link(repo, "github.com/ZhanGGQQ/nlp-sms-spam-templates"), 10.2, 14, 17, "UI")
+p("<b>Code and results</b>   " + link(repo, repo.removeprefix("https://")), 10.2, 14, 17, "UI")
 head("1   Introduction")
 p("A translation system may know the Kazakh word for teacher, мұғалім, yet need the form meaning “to the teachers”. Training examples include мұғалімдерді, the accusative plural, and many singular datives. No training row asks for a plural dative. Reusing an entire ending can therefore select a familiar but incorrect case.")
 box(L, y, width, 72, pale)
